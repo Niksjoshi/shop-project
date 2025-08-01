@@ -1,0 +1,12 @@
+<%- include('partials/header') %>
+<h2>Products</h2>
+<ul>
+  <% products.forEach(p=>{ %>
+    <li>
+      <img src="<%=p.imageUrl%>" width="100">
+      <h3><%=p.name%></h3>
+      <p>₹<%=p.price%></p>
+      <a href="/payment/<%=p._id%>">Buy Now</a>
+    </li>
+  <% }) %>
+</ul>

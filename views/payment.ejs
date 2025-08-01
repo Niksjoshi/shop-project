@@ -1,0 +1,14 @@
+<%- include('partials/header') %>
+<h2>Checkout: <%=product.name%></h2>
+<p>Price: ₹<%=product.price%></p>
+<form method="POST">
+  <label>Name on Card:</label><br>
+  <input name="cname" required><br>
+  <label>Card Number:</label><br>
+  <input name="cnumber" required><br>
+  <label>Expiry:</label><br>
+  <input name="cexp" required><br>
+  <label>CVV:</label><br>
+  <input name="ccvv" required><br>
+  <button type="submit">Pay ₹<%=product.price%></button>
+</form>
